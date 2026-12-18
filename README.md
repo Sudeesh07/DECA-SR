@@ -1,14 +1,5 @@
 # Stereo Image Super-Resolution (StereoSR)
 
-A next-generation stereo image super-resolution method featuring five architectural innovations:
-
-| Innovation | Description | Expected Gain |
-|---|---|---|
-| **DECA** | Deformable Epipolar Cross-Attention | +0.15-0.25 dB |
-| **HCPF** | Hierarchical Cross-View Pyramid Fusion | +0.10-0.20 dB |
-| **Frequency-Aware Dual-Stream** | FFT-domain high-frequency processing | +0.20-0.35 dB |
-| **Soft Occlusion Modeling** | Continuous confidence maps | +0.10-0.15 dB |
-| **TCVA** | Transposed (channel-wise) Cross-View Attention | +0.05-0.10 dB |
 
 ## Setup
 
